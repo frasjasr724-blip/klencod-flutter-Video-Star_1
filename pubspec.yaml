@@ -1,15 +1,20 @@
-name: video_star_1
-description: A professional task manager built with Flutter.
-publish_to: 'none'
-version: 1.0.0+1
 
-environment:
-  sdk: '>=3.0.0 <4.0.0'
-
-dependencies:
-  flutter:
-    sdk: flutter
-  shared_preferences: ^2.2.2
-
-flutter:
-  uses-material-design: true
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#00eaff"/>
+  <stop offset="0.5" stop-color="#0754ed"/>
+  <stop offset="1" stop-color="#3900a9"/>
+ </linearGradient>
+ <linearGradient id="star" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#ff36d5"/>
+  <stop offset="1" stop-color="#b900b9"/>
+ </linearGradient>
+</defs>
+<rect width="512" height="512" rx="85" fill="url(#bg)"/>
+<path d="M256 48 L315 174 L455 190 L351 287 L379 430 L256 360 L133 430 L161 287 L57 190 L197 174 Z"
+fill="url(#star)" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+<text x="256" y="475" text-anchor="middle"
+font-size="38" font-weight="bold" fill="white"
+font-family="Arial">VIDEO STAR</text>
+</svg>
